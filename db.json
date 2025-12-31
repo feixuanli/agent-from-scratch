@@ -1,3 +1,22 @@
 {
-  "messages": []
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi, i m chao",
+      "id": "6235fb7c-8668-4344-8bf1-6e9a718e9e97",
+      "createdAt": "2025-12-31T00:51:04.043Z"
+    },
+    {
+      "role": "user",
+      "content": "hi, i m chao",
+      "id": "5976b675-49a0-44c7-b1a9-fdc4a0499a82",
+      "createdAt": "2025-12-31T00:52:29.133Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi Chao! How can I assist you today?",
+      "id": "b151e8cc-0fbe-4708-920f-536f9395f3a8",
+      "createdAt": "2025-12-31T00:52:29.689Z"
+    }
+  ]
 }
