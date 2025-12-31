@@ -23,6 +23,50 @@
       "content": "Nice to meet you, Scott! How can I assist you today?",
       "id": "70a9b0ae-a6ec-4523-a4dd-81ce5c27e080",
       "createdAt": "2024-11-05T17:40:29.361Z"
+    },
+    {
+      "role": "user",
+      "content": "what's the weather",
+      "id": "c1293a0b-1007-40df-b534-3c6fa63849f1",
+      "createdAt": "2025-12-31T18:51:40.190Z"
+    },
+    {
+      "role": "assistant",
+      "content": "I don't have real-time weather data access. However, you can easily check the weather by using a weather website, app, or asking a voice assistant on your device. If you let me know your location, I can guide you on how to find the weather for your area!",
+      "refusal": null,
+      "annotations": [],
+      "id": "b79030be-b54d-4681-ad88-e9eb49ff6284",
+      "createdAt": "2025-12-31T18:51:42.409Z"
+    },
+    {
+      "role": "user",
+      "content": "what's the weather",
+      "id": "b439f3ec-f00a-4b9b-8434-686b6719bcce",
+      "createdAt": "2025-12-31T18:52:32.747Z"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "call_J95cJZa5IGCDIHYJpJEQrBXk",
+          "type": "function",
+          "function": {
+            "name": "getWeather",
+            "arguments": "{}"
+          }
+        }
+      ],
+      "refusal": null,
+      "annotations": [],
+      "id": "599d8f25-ab51-4fac-bb05-49045eae09aa",
+      "createdAt": "2025-12-31T18:52:34.491Z"
+    },
+    {
+      "role": "user",
+      "content": "hi",
+      "id": "226c0d04-eedf-4e81-81e6-7c51ee24d0f2",
+      "createdAt": "2025-12-31T22:35:30.133Z"
     }
   ]
 }
