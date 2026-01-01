@@ -2,26 +2,48 @@
   "messages": [
     {
       "role": "user",
-      "content": "how is the weather?",
-      "id": "9b6e5ffd-56da-4042-a503-d292cd79d093",
-      "createdAt": "2024-11-05T19:34:16.767Z"
+      "content": "how is the weather",
+      "id": "5e75002f-2797-4778-adfa-741b999e5806",
+      "createdAt": "2026-01-01T22:57:22.263Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Could you please specify the location for which you would like to know the weather?",
+      "refusal": null,
+      "annotations": [],
+      "id": "94e08866-a947-403c-8fa8-dbd107b0f75f",
+      "createdAt": "2026-01-01T22:57:23.793Z"
+    },
+    {
+      "role": "user",
+      "content": "san francisco",
+      "id": "570884a7-6111-4e42-b50d-20e9a9bc25e6",
+      "createdAt": "2026-01-01T22:58:42.899Z"
     },
     {
       "role": "assistant",
       "content": null,
       "tool_calls": [
         {
-          "id": "call_Pd2L6OWnviQmRf7RicWtvE6Y",
+          "id": "call_voxkfkZr3XIvQ2KjyeUDMF7A",
           "type": "function",
           "function": {
-            "name": "get_stuff",
-            "arguments": "{\"reasoning\":\"To provide accurate weather information.\"}"
+            "name": "get_weather",
+            "arguments": "{\"reasoning\":\"User requested the current weather for San Francisco.\"}"
           }
         }
       ],
       "refusal": null,
-      "id": "7c3e8fdd-f7f8-4103-9ac4-a361671aca41",
-      "createdAt": "2024-11-05T19:34:17.996Z"
+      "annotations": [],
+      "id": "45a275a2-c5c0-474f-bab8-8ed3e95ad7e6",
+      "createdAt": "2026-01-01T22:58:46.486Z"
+    },
+    {
+      "role": "tool",
+      "content": "hot, 90deg",
+      "tool_call_id": "call_voxkfkZr3XIvQ2KjyeUDMF7A",
+      "id": "c1badcdf-fb6b-4cb9-9ee3-55c836bb7733",
+      "createdAt": "2026-01-01T22:58:46.487Z"
     }
   ]
 }
