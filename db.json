@@ -2,53 +2,67 @@
   "messages": [
     {
       "role": "user",
-      "content": "my name is scott",
-      "id": "27d1e15d-15ff-44a3-af2e-daae1190e216",
-      "createdAt": "2024-11-05T20:42:53.667Z"
-    },
-    {
-      "role": "assistant",
-      "content": "Nice to meet you, Scott! How can I assist you today?",
-      "refusal": null,
-      "id": "7ba683d3-0160-4d12-bd19-74b5598bd049",
-      "createdAt": "2024-11-05T20:42:54.208Z"
-    },
-    {
-      "role": "user",
-      "content": "what is the weather in in mexico city",
-      "id": "e76aafe3-903f-4c0e-8ad3-c6ebc4111ad3",
-      "createdAt": "2024-11-05T20:43:04.149Z"
+      "content": "make an image for a dad joke",
+      "id": "e3b37d9a-839d-4da9-8e72-350513f07939",
+      "createdAt": "2026-01-02T21:23:35.409Z"
     },
     {
       "role": "assistant",
       "content": null,
       "tool_calls": [
         {
-          "id": "call_PE4XnGL48FBz7y47OM63eBtY",
+          "id": "call_tAd2LhnEQ4HTMNAZjuhnrhOZ",
           "type": "function",
           "function": {
-            "name": "get_weather",
-            "arguments": "{\"reasoning\":\"User asked for the current weather in Mexico City.\"}"
+            "name": "dad_joke",
+            "arguments": "{}"
           }
         }
       ],
       "refusal": null,
-      "id": "02bb2468-fb05-49ac-9455-20aa9cf1cb15",
-      "createdAt": "2024-11-05T20:43:04.908Z"
+      "annotations": [],
+      "id": "b689395b-6f86-47e3-a08c-009fb7300ad3",
+      "createdAt": "2026-01-02T21:23:35.921Z"
     },
     {
       "role": "tool",
-      "content": "hot, 90deg",
-      "tool_call_id": "call_PE4XnGL48FBz7y47OM63eBtY",
-      "id": "954a14e2-f21f-4e6b-9471-df6c3cc8fc68",
-      "createdAt": "2024-11-05T20:43:04.912Z"
+      "content": "How do locomotives know where they're going? Lots of training",
+      "tool_call_id": "call_tAd2LhnEQ4HTMNAZjuhnrhOZ",
+      "id": "293165f6-efcf-4eca-ae19-d4d2160dc794",
+      "createdAt": "2026-01-02T21:23:36.088Z"
     },
     {
       "role": "assistant",
-      "content": "The current weather in Mexico City is hot, with a temperature of 90°F. If you need more details or have any other questions, feel free to ask!",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "call_0vSxcs4qFLLdHxwdcdyTDjom",
+          "type": "function",
+          "function": {
+            "name": "generate_image",
+            "arguments": "{\"prompt\":\"A humorous cartoon scene depicting a locomotive with a graduation cap and a diploma, standing proudly on train tracks. The background shows a sunny day with fluffy clouds and trees. The locomotive has a big smile, and there are playful elements like a train conductor giving a thumbs up and a sign that says 'Lots of Training Ahead!'\"}"
+          }
+        }
+      ],
       "refusal": null,
-      "id": "1dedbb35-8a0c-41d3-97ad-e63f4edfb9eb",
-      "createdAt": "2024-11-05T20:43:05.822Z"
+      "annotations": [],
+      "id": "978e3471-001c-47ff-9b87-326503b1f274",
+      "createdAt": "2026-01-02T21:23:38.306Z"
+    },
+    {
+      "role": "tool",
+      "content": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-pzSSJUhRgRSSivm2qQv1RFIO/user-Ie7UhDj4rUa12ei30uJXdrIj/img-k6dnDcNPkMmlFkNajS7QldfV.png?st=2026-01-02T20%3A23%3A52Z&se=2026-01-02T22%3A23%3A52Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=b1a0ae1f-618f-4548-84fd-8b16cacd5485&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-01-02T21%3A23%3A52Z&ske=2026-01-03T21%3A23%3A52Z&sks=b&skv=2024-08-04&sig=u3/cS%2B%2BhY04cJqK%2BwKCQhI0KmTWz9RMMMdq0LsswDnY%3D",
+      "tool_call_id": "call_0vSxcs4qFLLdHxwdcdyTDjom",
+      "id": "fd745af3-0b3b-4762-ba14-30ce88be0eeb",
+      "createdAt": "2026-01-02T21:23:52.936Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Here's a humorous image inspired by the dad joke: \"How do locomotives know where they're going? Lots of training.\" \n\n![Dad Joke Image](https://oaidalleapiprodscus.blob.core.windows.net/private/org-pzSSJUhRgRSSivm2qQv1RFIO/user-Ie7UhDj4rUa12ei30uJXdrIj/img-k6dnDcNPkMmlFkNajS7QldfV.png?st=2026-01-02T20%3A23%3A52Z&se=2026-01-02T22%3A23%3A52Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=b1a0ae1f-618f-4548-84fd-8b16cacd5485&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-01-02T21%3A23%3A52Z&ske=2026-01-03T21%3A23%3A52Z&sks=b&skv=2024-08-04&sig=u3/cS%2B%2BhY04cJqK%2BwKCQhI0KmTWz9RMMMdq0LsswDnY%3D)\n\nEnjoy!",
+      "refusal": null,
+      "annotations": [],
+      "id": "3d752c57-c96c-43aa-adbb-281fd7647954",
+      "createdAt": "2026-01-02T21:23:58.238Z"
     }
   ]
 }

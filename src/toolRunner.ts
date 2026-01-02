@@ -1,6 +1,12 @@
 import type OpenAI from 'openai'
-
-const getWeather = () => `hot, 90deg`
+import {
+  dadJoke,
+  dadJokeToolDefinition,
+  reddit,
+  redditToolDefinition,
+  genertateImage,
+  generateImageToolDefinition,
+} from './tools'
 
 export const runTool = async (
   toolCall: OpenAI.Chat.Completions.ChatCompletionMessageToolCall,
@@ -12,9 +18,13 @@ export const runTool = async (
   }
 
   switch (toolCall.function.name) {
-    case 'get_weather':
-      return getWeather(input)
+    case generateImageToolDefinition.name:
+      return genertateImage(input)
+    case dadJokeToolDefinition.name:
+      return dadJoke(input)
+    case redditToolDefinition.name:
+      return reddit(input)
     default:
-      throw new Error(`Unknown tool: ${toolCall.function.name}`)
+      return 'Unknown tool'
   }
 }
